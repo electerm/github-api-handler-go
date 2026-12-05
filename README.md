@@ -1,7 +1,5 @@
 # github-api-handler-go
 
-[Electerm documentation](https://docs.electerm.org)
-
 ## run
 ```
 git clone git@github.com:electerm/github-api-handler-go.git
